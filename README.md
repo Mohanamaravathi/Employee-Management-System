@@ -8,7 +8,7 @@ This project demonstrates an end-to-end DevOps workflow by integrating Docker, J
 
 Technologies Used
 
-* Programming Language: Java 21
+* Programming Language: Java 17
 * Backend Framework: Spring Boot
 * Database: MySQL
 * Build Tool: Maven
@@ -46,6 +46,7 @@ The Jenkins pipeline contains five stages:
 Docker Hub Repository
 
 Employee Management System – Docker Hub
+https://hub.docker.com/r/mohanamaravathi/employee-management-system
 
 Docker images are tagged using the Jenkins build number.
 
